@@ -55,20 +55,40 @@ export default function Account() {
     setMessage("Your account has been deleted.");
   }
 
+  if (!userId) {
+    return (
+      <main className="flex min-h-screen items-center justify-center bg-[radial-gradient(circle_at_top_left,#6B2A5C,#3B1235_45%,#1E081B)] px-4 py-10 text-[#2A0C26]">
+        <div className="grid w-full max-w-md overflow-hidden rounded-3xl border border-[#D9B77C] shadow-2xl md:max-w-4xl md:grid-cols-2">
+          <div className="relative hidden md:block">
+            <img src="/couple.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1E081B] via-transparent to-transparent" />
+            <p className="absolute bottom-8 left-8 right-8 font-serif text-3xl leading-snug text-[#FBF1F2]">
+              Your next chapter is waiting.
+            </p>
+          </div>
+          <form onSubmit={logIn} className="flex flex-col justify-center gap-4 bg-[#FBF1F2] p-8 md:min-h-[560px] md:p-12">
+            <a href="/" className="font-serif text-xl text-[#3B1235]">Amora</a>
+            <h1 className="font-serif text-3xl">Welcome back</h1>
+            <label className="flex flex-col gap-1">Email
+              <input name="email" type="email" autoComplete="email" required className={field} />
+            </label>
+            <label className="flex flex-col gap-1">Password
+              <input name="password" type="password" autoComplete="current-password" required className={field} />
+            </label>
+            <a href="/reset" className="self-end text-sm underline">Forgot your password?</a>
+            <button className={button}>Log in</button>
+            {message && <p role="status">{message}</p>}
+            <p className="text-center">New to Amora? <a href="/signup" className="underline">Create an account</a></p>
+          </form>
+        </div>
+      </main>
+    );
+  }
+
   return (
     <main className="min-h-screen bg-[#FBF1F2] text-[#2A0C26]">
       <div className="mx-auto flex max-w-sm flex-col gap-4 px-6 py-16">
-        {!userId ? (
-          <form onSubmit={logIn} className="flex flex-col gap-4">
-            <h1 className="text-3xl font-semibold">Log in</h1>
-            <input name="email" type="email" required aria-label="Email" placeholder="Email" className={field} />
-            <input name="password" type="password" required aria-label="Password" placeholder="Password" className={field} />
-            <button className={button}>Log in</button>
-            <a href="/reset" className="underline">Forgot your password?</a>
-            <a href="/signup" className="underline">Create an account</a>
-          </form>
-        ) : (
-          profile && (
+        {profile && (
             <form onSubmit={save} className="flex flex-col gap-4">
               <h1 className="text-3xl font-semibold">Your profile</h1>
               <input name="first_name" maxLength={50} aria-label="First name" placeholder="First name"
@@ -87,7 +107,6 @@ export default function Account() {
                 <button type="button" onClick={() => setConfirming(true)} className="underline">Delete account</button>
               )}
             </form>
-          )
         )}
         {message && <p role="status">{message}</p>}
       </div>

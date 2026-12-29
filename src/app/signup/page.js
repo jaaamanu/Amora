@@ -37,9 +37,18 @@ export default function Signup() {
   }
 
   return (
-    <main className="min-h-screen bg-[#FBF1F2] text-[#2A0C26]">
-      <form onSubmit={signUp} className="mx-auto flex max-w-sm flex-col gap-4 px-6 py-16">
-        <h1 className="text-3xl font-semibold">Create your account</h1>
+    <main className="flex min-h-screen items-center justify-center bg-[radial-gradient(circle_at_top_left,#6B2A5C,#3B1235_45%,#1E081B)] px-4 py-10 text-[#2A0C26]">
+      <div className="grid w-full max-w-md overflow-hidden rounded-3xl border border-[#D9B77C] shadow-2xl md:max-w-4xl md:grid-cols-2">
+        <div className="relative hidden md:block">
+          <img src="/couple.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1E081B] via-transparent to-transparent" />
+          <p className="absolute bottom-8 left-8 right-8 font-serif text-3xl leading-snug text-[#FBF1F2]">
+            Real people. Meaningful connections.
+          </p>
+        </div>
+        <form onSubmit={signUp} className="flex flex-col gap-4 bg-[#FBF1F2] p-8 md:p-12">
+        <a href="/" className="font-serif text-xl text-[#3B1235]">Amora</a>
+        <h1 className="font-serif text-3xl">Create your account</h1>
         <label className="flex flex-col gap-1">Email
           <input name="email" type="email" required className={field} />
         </label>
@@ -55,6 +64,7 @@ export default function Signup() {
         {message && <p role="status">{message}</p>}
         <a href="/account" className="underline">I already have an account</a>
       </form>
+      </div>
     </main>
   );
 }
