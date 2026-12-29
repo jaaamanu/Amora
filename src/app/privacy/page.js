@@ -4,11 +4,11 @@ const email = "adminmajortech@gmail.com";
 
 const sections = [
   ["Who we are", "Amora is operated by Major Tech Trading (Pty) Ltd, South Africa. We are the responsible party under the Protection of Personal Information Act (POPIA). Our Information Officer is Brian Puwe Mandla."],
-  ["What we collect", "Your email address and the date you joined our waiting list. Our hosting providers may also record technical data, such as your IP address and browser type, to run and protect the website."],
-  ["Why we collect it", "To send you news about Amora’s launch, based on your consent, and to keep the website secure. Giving us your email is voluntary, but we cannot add you to the list without it."],
-  ["Who we share it with", "We do not sell your information. Supabase stores our waiting list and Vercel hosts our website. They may process information outside South Africa. We may also disclose information where the law requires it."],
-  ["How long we keep it", "Until you ask us to remove you, or until we no longer need the waiting list for Amora’s launch. We then delete it."],
-  ["Your rights", "You may ask to see, correct or delete your information, object to our use of it, or withdraw your consent at any time. Email us to do so."],
+  ["What we collect", "For the waiting list: your email address and the date you joined. For an account: your email address, password (stored in scrambled form), date of birth, and any first name and description you add. Your browser stores a token to keep you logged in. Our hosting providers may also record technical data, such as your IP address and browser type, to run and protect the website."],
+  ["Why we collect it", "To send launch news to the waiting list, based on your consent. To create and run your account, check that you are at least 18, send account emails and keep the website secure. Giving us this information is voluntary, but we cannot add you to the list or open an account without the required details."],
+  ["Who we share it with", "We do not sell your information. Supabase stores our waiting list and accounts, and Vercel hosts our website. They may process information outside South Africa. We may also disclose information where the law requires it."],
+  ["How long we keep it", "Waiting list details are kept until you ask us to remove them or the list is no longer needed. Account details are kept until you delete your account. Copies may remain for a limited time in our providers’ backups and logs."],
+  ["Your rights", "You may ask to see, correct or delete your information, object to our use of it, or withdraw your consent at any time. You can delete your account on your account page. For anything else, including leaving the waiting list, email us."],
   ["Age", "Amora is only for people aged 18 and over."],
 ];
 
