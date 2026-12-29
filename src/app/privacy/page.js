@@ -1,3 +1,4 @@
+import Logo from "../Logo";
 export const metadata = { title: "Privacy notice | Amora" };
 
 const email = "adminmajortech@gmail.com";
