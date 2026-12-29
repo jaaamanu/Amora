@@ -1,5 +1,6 @@
 "use client";
 
+import Logo from "../Logo";
 import { useState } from "react";
 import { supabase } from "../supabase";
 
@@ -47,7 +48,7 @@ export default function Signup() {
           </p>
         </div>
         <form onSubmit={signUp} className="flex flex-col gap-4 bg-[#FBF1F2] p-8 md:p-12">
-        <a href="/" className="font-serif text-xl text-[#3B1235]">Amora</a>
+        <Logo className="font-serif text-2xl" />
         <h1 className="font-serif text-3xl">Create your account</h1>
         <label className="flex flex-col gap-1">Email
           <input name="email" type="email" required className={field} />

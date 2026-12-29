@@ -16,7 +16,7 @@ export default function Privacy() {
   return (
     <main className="min-h-screen bg-[#FBF1F2] text-[#2A0C26]">
       <div className="mx-auto flex max-w-2xl flex-col gap-8 px-6 py-16 leading-relaxed">
-        <a href="/" className="underline">Back to Amora</a>
+        <Logo className="text-2xl font-semibold" />
         <h1 className="text-4xl font-semibold">Privacy notice</h1>
         <p>Last updated: 29 December 2026</p>
         {sections.map(([title, text]) => (

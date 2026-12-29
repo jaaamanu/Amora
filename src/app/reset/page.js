@@ -1,5 +1,6 @@
 "use client";
 
+import Logo from "../Logo";
 import { useEffect, useState } from "react";
 import { supabase } from "../supabase";
 
@@ -37,7 +38,7 @@ export default function Reset() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-[radial-gradient(circle_at_top_left,#6B2A5C,#3B1235_45%,#1E081B)] px-4 py-10 text-[#2A0C26]">
       <div className="flex w-full max-w-md flex-col gap-4 rounded-3xl border border-[#D9B77C] bg-[#FBF1F2] p-8 shadow-2xl md:p-12">
-        <a href="/" className="font-serif text-xl text-[#3B1235]">Amora</a>
+        <Logo className="font-serif text-2xl" />
         <h1 className="font-serif text-3xl">Reset your password</h1>
         {loggedIn ? (
           <form key="new" onSubmit={changePassword} className="flex flex-col gap-4">

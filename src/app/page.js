@@ -1,3 +1,4 @@
+import Logo from "./Logo";
 import Image from "next/image";
 import { Gloock, Figtree } from "next/font/google";
 import Waitlist from "./Waitlist";
@@ -25,7 +26,7 @@ export default function Home() {
     <main className={`${figtree.className} bg-[#FBF1F2] text-[#2A0C26]`}>
       <div className="bg-[#3B1235] pb-20 text-[#FBF1F2]">
         <header className={`${wrap} flex flex-wrap items-center justify-between gap-4 py-6`}>
-          <span className={`${gloock.className} text-3xl`}>Amora</span>
+          <Logo className={`${gloock.className} text-3xl`} />
           <nav className="flex gap-7">
             <a href="#how">How it works</a>
             <a href="#safety">Safety</a>
