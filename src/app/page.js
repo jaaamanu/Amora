@@ -29,6 +29,8 @@ export default function Home() {
           <nav className="flex gap-7">
             <a href="#how">How it works</a>
             <a href="#safety">Safety</a>
+            <a href="/account">Log in</a>
+            <a href="/privacy">Privacy</a>
           </nav>
         </header>
 
