@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { supabase } from "../supabase";
+import ProfilePhoto from "../ProfilePhoto";
 
 const field = "min-h-12 rounded-xl border border-[#8A6A83] bg-white px-4 py-2";
 const button = "min-h-12 rounded-full bg-[#3B1235] font-semibold text-white";
@@ -47,6 +48,8 @@ export default function Account() {
   }
 
   async function deleteAccount() {
+    const removed = await supabase.storage.from("photos").remove([`${userId}/photo.jpg`]);
+    if (removed.error) return setMessage("Could not delete your photo. Please try again.");
     const { error } = await supabase.rpc("delete_own_account");
     if (error) return setMessage("Could not delete your account. Please try again.");
     await supabase.auth.signOut({ scope: "local" });
@@ -86,11 +89,13 @@ export default function Account() {
   }
 
   return (
-    <main className="min-h-screen bg-[#FBF1F2] text-[#2A0C26]">
-      <div className="mx-auto flex max-w-sm flex-col gap-4 px-6 py-16">
+    <main className="flex min-h-screen items-center justify-center bg-[radial-gradient(circle_at_top_left,#6B2A5C,#3B1235_45%,#1E081B)] px-4 py-10 text-[#2A0C26]">
+      <div className="flex w-full max-w-md flex-col gap-4 rounded-3xl border border-[#D9B77C] bg-[#FBF1F2] p-8 shadow-2xl md:p-12">
+        <a href="/" className="font-serif text-xl text-[#3B1235]">Amora</a>
         {profile && (
             <form onSubmit={save} className="flex flex-col gap-4">
-              <h1 className="text-3xl font-semibold">Your profile</h1>
+              <h1 className="font-serif text-3xl">Your profile</h1>
+              <ProfilePhoto userId={userId} />
               <input name="first_name" maxLength={50} aria-label="First name" placeholder="First name"
                 defaultValue={profile.first_name ?? ""} className={field} />
               <textarea name="about" maxLength={500} rows={4} aria-label="About me" placeholder="About me"
