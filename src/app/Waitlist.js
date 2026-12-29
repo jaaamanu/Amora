@@ -39,6 +39,7 @@ export default function Waitlist() {
         <input type="checkbox" required className="h-5 w-5 shrink-0" />
         I am 18 or older and agree to receive emails about Amora’s launch.
       </label>
+      <a href="/privacy" className="text-sm underline">Read our privacy notice</a>
       <button
         type="submit"
         disabled={status === "saving"}
