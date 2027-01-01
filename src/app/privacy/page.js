@@ -1,7 +1,7 @@
 import Logo from "../Logo";
 export const metadata = { title: "Privacy notice | Amora" };
 
-const email = "adminmajortech@gmail.com";
+const email = "admin@amoravibe.com";
 
 const sections = [
   ["Who we are", "Amora is operated by Major Tech Trading (Pty) Ltd, South Africa. We are the responsible party under the Protection of Personal Information Act (POPIA). Our Information Officer is Brian Puwe Mandla."],
