@@ -44,8 +44,8 @@ export default function Home() {
               A verified dating community for adults anywhere in the world. A few
               thoughtful introductions each day, and time to get to know them.
             </p>
-            <a href="#join" className={`${button} bg-[#E9A7B5] text-[#2A0C26]`}>
-              Join the waiting list
+            <a href="#signup" className={`${button} bg-[#E9A7B5] text-[#2A0C26]`}>
+              Create your profile
             </a>
             <p className="text-sm">For ages 18 and over.</p>
           </div>
