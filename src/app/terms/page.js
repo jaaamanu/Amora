@@ -1,10 +1,7 @@
-// Run from the amora folder with: node add-terms.js
-const fs = require("fs");
-
-const terms = `// Fill these in before publishing
-const registrationNumber = "2021/856257/07";
-const physicalAddress = "online";
-const email = "admin@amoravibe.com";
+// Fill these in before publishing
+const registrationNumber = "";
+const physicalAddress = "";
+const email = "adminmajortech@gmail.com";
 
 export const metadata = { title: "Terms of use | Amora" };
 
@@ -43,27 +40,3 @@ export default function Terms() {
     </main>
   );
 }
-`;
-
-fs.mkdirSync("src/app/terms", { recursive: true });
-if (!fs.existsSync("src/app/terms/page.js")) fs.writeFileSync("src/app/terms/page.js", terms);
-console.log("Terms page ready");
-
-function patch(file, marker, find, replace) {
-  const code = fs.readFileSync(file, "utf8");
-  if (code.includes(marker)) return console.log("Already done: " + file);
-  const updated = code.replace(find, replace);
-  if (updated === code) return console.log("NOT CHANGED (tell Claude): " + file);
-  fs.writeFileSync(file, updated);
-  console.log("Updated: " + file);
-}
-
-patch("src/app/signup/page.js", 'href="/terms"', /([ \t]*)<button disabled=\{busy\}/, (_m, space) =>
-  space + '<label className="flex items-start gap-3 text-sm">\n' +
-  space + '  <input type="checkbox" required className="mt-1 h-5 w-5 shrink-0" />\n' +
-  space + '  <span>I agree to the <a href="/terms" target="_blank" className="underline">terms of use</a> and have read the <a href="/privacy" target="_blank" className="underline">privacy notice</a>.</span>\n' +
-  space + '</label>\n' +
-  space + '<button disabled={busy}');
-
-patch("src/app/page.js", 'href="/terms"', /<a href="\/privacy">Privacy<\/a>/,
-  '<a href="/privacy">Privacy</a>\n            <a href="/terms">Terms</a>');

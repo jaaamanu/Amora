@@ -59,6 +59,10 @@ export default function Signup() {
         <label className="flex flex-col gap-1">Date of birth
           <input name="dob" type="date" required className={field} />
         </label>
+        <label className="flex items-start gap-3 text-sm">
+          <input type="checkbox" required className="mt-1 h-5 w-5 shrink-0" />
+          <span>I agree to the <a href="/terms" target="_blank" className="underline">terms of use</a> and have read the <a href="/privacy" target="_blank" className="underline">privacy notice</a>.</span>
+        </label>
         <button disabled={busy} className="min-h-12 rounded-full bg-[#3B1235] font-semibold text-white">
           {busy ? "Creating..." : "Create account"}
         </button>

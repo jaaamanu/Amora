@@ -32,6 +32,7 @@ export default function Home() {
             <a href="#safety">Safety</a>
             <a href="/account">Log in</a>
             <a href="/privacy">Privacy</a>
+            <a href="/terms">Terms</a>
           </nav>
         </header>
 
