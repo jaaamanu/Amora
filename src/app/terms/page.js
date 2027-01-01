@@ -1,7 +1,7 @@
 // Fill these in before publishing
 const registrationNumber = "";
 const physicalAddress = "";
-const email = "adminmajortech@gmail.com";
+const email = "admin@amoravibe.com";
 
 export const metadata = { title: "Terms of use | Amora" };
 
