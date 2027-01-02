@@ -15,6 +15,7 @@ const sections = [
   ["Removing content and accounts", "We may remove content or suspend or close an account that breaks these terms or puts others at risk. You can ask us to review that decision. You can delete your account at any time on your account page."],
   ["Our responsibility", "We take reasonable care, but cannot promise that Amora will always work or that you will find a match. As far as the law allows, we are not responsible for what other members do. Nothing here limits rights you have under the Consumer Protection Act or other law, or our liability for gross negligence."],
   ["Changes and law", "We will post changes here and tell members about important ones. South African law applies."],
+  ["Matching and chat","Chat opens only when two members show interest in each other. You may block or report anyone. We may read messages connected to a report or safety concern, as described in our privacy notice, and remove members who break these terms."],
 ];
 
 export default function Terms() {

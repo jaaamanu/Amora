@@ -11,6 +11,9 @@ const sections = [
   ["How long we keep it", "Waiting list details are kept until you ask us to remove them or the list is no longer needed. Account details are kept until you delete your account. Copies may remain for a limited time in our providers’ backups and logs."],
   ["Your rights", "You may ask to see, correct or delete your information, object to our use of it, or withdraw your consent at any time. You can delete your account on your account page. For anything else, including leaving the waiting list, email us."],
   ["Age", "Amora is only for people aged 18 and over."],
+  ["Matching, messages and safety","Approved testers can see each other’s first name, description and photo. We record who you show interest in, your matches, the messages you send, who you block and any report you make. We use this to run matching and chat and to keep members safe."],
+  ["Who can read your messages","Your match can read what you send. Messages are not end-to-end encrypted, so we can technically access them. We only look at them to investigate a report or safety concern, fix a fault or meet a legal duty."],
+  ["Deleting matches and messages","Deleting your account also deletes your likes, blocks and messages, including messages in your matches’ conversations. A report’s reason and date may be kept after an account is deleted. Blocking someone hides a conversation but does not delete it."],
 ];
 
 export default function Privacy() {
@@ -19,7 +22,7 @@ export default function Privacy() {
       <div className="mx-auto flex max-w-2xl flex-col gap-8 px-6 py-16 leading-relaxed">
         <Logo className="text-2xl font-semibold" />
         <h1 className="text-4xl font-semibold">Privacy notice</h1>
-        <p>Last updated: 29 December 2026</p>
+        <p>Last updated: 1 January 2027</p>
         {sections.map(([title, text]) => (
           <section key={title}>
             <h2 className="mb-2 text-xl font-semibold">{title}</h2>
