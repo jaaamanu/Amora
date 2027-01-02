@@ -27,7 +27,9 @@ function Person({ person, onLike, onBlock }) {
       <h3 className="font-serif text-2xl">{person.first_name || "New member"}</h3>
       <p className="break-words">{person.about}</p>
       {person.matched ? (
-        <p className="font-semibold">It’s a match</p>
+        <a href={`/chat?with=${person.id}`} className={`${action} flex items-center justify-center`}>
+          It’s a match · Message
+        </a>
       ) : (
         <button type="button" disabled={person.liked} onClick={() => onLike(person)} className={action}>
           {person.liked ? "Interest sent" : "I’m interested"}
